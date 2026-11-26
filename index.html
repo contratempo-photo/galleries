@@ -1,0 +1,47 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contratempo Gallery</title>
+<style>
+* {
+  box-sizing: border-box;
+}
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #EDC17F;
+}
+.gallery {
+  display: flex;
+  gap: 0;
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  align-items: center;
+  height: 100vh;
+}
+.gallery::-webkit-scrollbar {
+  display: none;
+}
+.gallery img {
+  height: 90vh;
+  width: auto;
+  max-width: none;
+  flex-shrink: 0;
+  display: block;
+}
+</style>
+</head>
+<body>
+<div class="gallery">
+  <img src="https://picsum.photos/id/1015/900/600" alt="Test photo 1">
+  <img src="https://picsum.photos/id/1011/400/600" alt="Test photo 2">
+  <img src="https://picsum.photos/id/1039/900/600" alt="Test photo 3">
+  <img src="https://picsum.photos/id/1025/400/600" alt="Test photo 4">
+  <img src="https://picsum.photos/id/1043/900/600" alt="Test photo 5">
+</div>
+</body>
+</html>
